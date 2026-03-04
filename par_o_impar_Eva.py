@@ -1,3 +1,4 @@
+# Programa para determinar si un número es par o impar
 numero = int(input('Escribe un número: '))
 
 if numero % 2 == 0:
